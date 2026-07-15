@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Movie Review Form</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    margin:30px;
+    background:#f8f8f8;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.left{
+    flex:2;
+}
+
+.right{
+    flex:1;
+    text-align:center;
+}
+
+input[type=text], textarea{
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+}
+
+textarea{
+    height:80px;
+}
+
+img{
+    width:250px;
+}
+
+.section{
+    margin-top:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    font-size:16px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>MOVIE REVIEW</h1>
+
+<form>
+
+<div class="row">
+
+<div class="left">
+
+<label>Movie Title</label>
+<input type="text" value="TAMAS">
+
+<label>Director</label>
+<input type="text" value="Gagan Rajesh R">
+
+<label>Production</label>
+<input type="text" value="Durgambha Production">
+
+<div class="section">
+<h3>My Feelings About This Movie</h3>
+
+<input type="radio" name="feeling"> Will Watch It Again<br><br>
+
+<input type="radio" name="feeling"> My New Favourite Movie<br><br>
+
+<input type="radio" name="feeling"> Must Watch<br><br>
+
+<input type="radio" name="feeling"> Regret Watching<br><br>
+
+<input type="radio" name="feeling"> I Did Not Like It At All<br><br>
+
+<input type="radio" name="feeling"> Very Moving<br><br>
+
+<input type="radio" name="feeling"> Extremely Boring
+
+</div>
+
+<div class="section">
+<h3>Suggestion</h3>
+<textarea></textarea>
+</div>
+
+<div class="section">
+<h3>Rating</h3>
+
+<input type="radio" name="rating">⭐
+<input type="radio" name="rating">⭐⭐
+<input type="radio" name="rating">⭐⭐⭐
+<input type="radio" name="rating">⭐⭐⭐⭐
+<input type="radio" name="rating">⭐⭐⭐⭐⭐
+
+</div>
+
+</div>
+
+<div class="right">
+<img src= "C:\Users\'\Pictures\WhatsApp Image 2026-07-16 at 12.32.17 AM.jpeg" alt="Movie Poster">
+</div>
+
+</div>
+
+<div class="section">
+<h3>Best Moments</h3>
+<textarea></textarea>
+</div>
+
+<div class="section">
+<h3>Worst Moments</h3>
+<textarea></textarea>
+</div>
+
+<div class="section">
+<h3>Favourite Quotes</h3>
+<textarea></textarea>
+</div>
+
+<button type="submit">Submit Review</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
